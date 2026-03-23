@@ -1,6 +1,6 @@
 # Web Automation Engine
 
-A high-performance concurrent browser session manager powered by Python and Selenium. The **WebAutomationEngine** focuses on reliability, robustness, and performance by abstracting away common web automation problems like session lifecycle, proxy rotation, identity management, and task scheduling.
+Um gerenciador de sessões de navegadores simultâneos de alta performance construído com Python e Selenium. A **WebAutomationEngine** foca em confiabilidade, robustez e velocidade, abstraindo problemas comuns de automação web, como ciclo de vida de sessões, rotação de proxies, gerenciamento de identidade e agendamento de tarefas.
 
 ## 🚀 Funcionalidades Principais
 
