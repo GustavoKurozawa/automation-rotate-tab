@@ -62,7 +62,7 @@ print(task2.result())
 engine.shutdown()
 ```
 
-## 🧪 Testes Unitários
+## Testes Unitários
 
 Este projeto conta com uma cobertura extrema descrita pela suíte de 191 testes unitários incluídos no diretório `/tests`.
 Para rodá-los:
