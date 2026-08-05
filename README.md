@@ -2,7 +2,7 @@
 
 Um gerenciador de sessões de navegadores simultâneos de alta performance construído com Python e Selenium. A **WebAutomationEngine** foca em confiabilidade, robustez e velocidade, abstraindo problemas comuns de automação web, como ciclo de vida de sessões, rotação de proxies, gerenciamento de identidade e agendamento de tarefas.
 
-## 🚀 Funcionalidades Principais
+## Funcionalidades Principais
 
 * **Pool de Sessões (Session Pool)**: Evita inicialização lenta de navegadores mantendo um pool de navegadores já prontos e abertos ("pre-warming").
 * **Isolamento de Perfis (Profile Isolation)**: Cada sessão tem seu próprio `user-data-dir` isolado para que cookies, storages e caches não vazem entre abas/instâncias.
@@ -15,7 +15,7 @@ Um gerenciador de sessões de navegadores simultâneos de alta performance const
 * **Tolerância a Falhas**: Tratamento ativo para instabilidade de provedores de proxies e erros de carregamento, refazendo as ligações.
 * **Desligamento Seguro (Graceful Shutdown)**: Trata da eliminação de processos zumbi, arquivos de perfil e memórias antes de fechar a thread principal.
 
-## 📦 Como Instalar
+## Como Instalar
 
 ```bash
 # 1. Crie e ative seu ambiente virtual (recomendado)
@@ -29,7 +29,7 @@ pip install selenium pytest
 # 3. Certifique-se de que tenha o Google Chrome instalado na máquina.
 ```
 
-## 💻 Exemplo de Uso (Como Funciona)
+## Exemplo de Uso (Como Funciona)
 
 A Engine injeta um objeto `WebDriver` do Selenium como primeiro argumento da sua função.
 
